@@ -15,14 +15,6 @@
     - jmespath==0.9.4
     extra_args: --user
 
-# Install required Ansible Galaxy modules
-
-- name: Install Ansible Galaxy modules
-  command: ansible-galaxy install -r requirements.yaml
-  register: ag_result
-  changed_when: "'downloading role' in ag_result.stdout"
-  when: sq_import_galaxy | bool
-
 # Kubernetes credentials ------------------------------------------------------
 
 # We don't use the Kubernetes credentials directly,

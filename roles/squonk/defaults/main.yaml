@@ -5,9 +5,6 @@
 sq_state: present
 sq_website_state: present
 
-# Import Galaxy modules?
-sq_import_galaxy: no
-
 # A the name of the parameter vault for the deployment.
 # Used to load deployment-specific variables
 # from the file '{{ sq_name }}-parameters.vault'
